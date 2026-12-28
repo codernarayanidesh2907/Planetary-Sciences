@@ -89,22 +89,22 @@ E = g \times channel + offset
 - Generated an initial spectral analysis catalog.
 
 These categories are exploratory and are not yet independently validated physical flare classifications.
-7. Week 2 – Advanced Spectral Analysis
-7.1 Statistical Spectral Fitting
+ ### 7. Week 2 – Advanced Spectral Analysis
+# 7.1 Statistical Spectral Fitting
 - Applied Cash-statistic (C-stat) fitting to model Mg, Al, and Si emission lines.
 - Estimated elemental line counts and Mg/Si and Al/Si intensity ratios.
 - Analysed real flare observations R1 and R2.
-7.2 Uncertainty Estimation
+# 7.2 Uncertainty Estimation
 - Used Hessian-based covariance matrices to estimate parameter uncertainties.
 - Applied bootstrap resampling to validate uncertainty estimates.
 - Investigated parameter degeneracy, boundary constraints, and fitting reliability.
 - Compared covariance-based and bootstrap-based uncertainties.
-7.3 Ca-Kα Emission Analysis
+# 7.3 Ca-Kα Emission Analysis
 - Investigated Ca-Kα emission in the 3.0–4.5 keV energy range.
 - Compared spectral fits with and without a Gaussian Ca-Kα component at 3.691 keV.
 - Used the change in Cash statistic (ΔC) to evaluate improvements in spectral fitting.
 - Investigated the relationship between fitted Ca-Kα counts and XSM flare flux.
-7.4 Key Findings
+# 7.4 Key Findings
 - Observed a positive correlation of approximately 0.7078 between XSM flare flux and fitted Ca-Kα counts.
 - Identified potential Ca-Kα candidates using a provisional ΔC threshold.
 - Found that uncertainty estimation is essential for interpreting elemental ratios reliably.
