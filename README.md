@@ -41,14 +41,15 @@ This is an evolving project, with further analysis and validation currently in p
 Planetary-Sciences/
 │
 ├── notebooks/
-│   └── Week1+2.ipynb
+│   ├── Week1+2.ipynb
+│   └── Week2.ipynb
 │
 ├── results/
-│   └── week1_flare_catalog.csv
+│   ├── week1_flare_catalog.csv
+│   └── week2_ratios_catalog (1).csv
 │
 └── README.md
 ```
-
 ## Work Completed So Far
 
 ### 1. Dataset Exploration
